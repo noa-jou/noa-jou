@@ -41,7 +41,7 @@ I believe that understanding people and their needs is just as important as unde
 - Digital Forensics
 - Industrial & OT Security
 - Governance, Risk & Compliance (GRC)
-- Cryptography & Data Privacy
+- Data Privacy
 - Secure Software Development
 
 ## Security & Privacy Projects
