@@ -1,4 +1,4 @@
-# Hi, I'm Noa Jou.
+# Hi, I'm Noa.
 
 [繁體中文](README.zh-TW.md)
 
