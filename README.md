@@ -1,5 +1,7 @@
 # Hi, I'm Noa Jou.
 
+[繁體中文](README.zh-TW.md)
+
 **Software Engineer | Cybersecurity | Independent Developer**
 
 *Building practical, secure, and human-centered software.*
