@@ -41,7 +41,7 @@
 - 數位鑑識（Digital Forensics）
 - 工業與營運技術安全（Industrial & OT Security）
 - 治理、風險與法規遵循（GRC）
-- 密碼學與資料隱私
+- 資料隱私
 - 安全軟體開發
 
 ## 資訊安全與隱私相關作品
